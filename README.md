@@ -115,10 +115,11 @@ pytest tests/ -v
 ruff check . && ruff format .
 ```
 
-## 📸 Screenshots & Live Demo
+## 📸 Screenshots
 
-- **Live Demo:** _(coming soon — deploy to Render, Railway, or similar)_
-- **Screenshots:** _(add dashboard screenshots here)_
+![Exoplanet Discovery Dashboard](docs/screenshots/dashboard-screenshot.jpeg)
+
+**Live Demo:** _(coming soon — deploy to Render, Railway, or similar)_
 
 ## 📄 Data Source
 
