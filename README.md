@@ -119,7 +119,7 @@ ruff check . && ruff format .
 
 ![Exoplanet Discovery Dashboard](docs/screenshots/dashboard-screenshot.jpeg)
 
-**Live Demo:** _(coming soon — deploy to Render, Railway, or similar)_
+
 
 ## 📄 Data Source
 
